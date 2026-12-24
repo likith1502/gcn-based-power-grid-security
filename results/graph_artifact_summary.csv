@@ -1,0 +1,17 @@
+Artifact,Shape,Data Type,Size (Bytes),Status
+adjacency_matrix.npy,"(14, 14)",float32,912,PASS
+adjacency_with_self_loops.npy,"(14, 14)",float32,912,PASS
+normalized_adjacency.npy,"(14, 14)",float32,912,PASS
+edge_index.npy,"(2, 40)",int64,768,PASS
+edge_index_with_self_loops.npy,"(2, 54)",int64,992,PASS
+directed_edge_to_line.npy,"(40,)",int64,448,PASS
+node_order.npy,"(14,)",int64,240,PASS
+node_degrees.npy,"(14,)",int64,240,PASS
+physical_edge_pairs.npy,"(20, 2)",int64,448,PASS
+node_feature_indices.npy,"(4, 14)",int64,576,PASS
+edge_feature_indices.npy,"(4, 20)",int64,768,PASS
+node_availability_mask.npy,"(4, 14)",float32,352,PASS
+edge_availability_mask.npy,"(4, 20)",float32,448,PASS
+incident_edge_indices.npy,"(14, 5)",int64,688,PASS
+incident_flow_mask.npy,"(14, 5)",float32,408,PASS
+time_lags.npy,"(4,)",int64,160,PASS

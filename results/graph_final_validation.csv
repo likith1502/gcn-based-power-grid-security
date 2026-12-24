@@ -1,0 +1,31 @@
+Validation,Details,Status
+Master graph metadata loaded,,PASS
+All 29 graph artifacts exist,,PASS
+Physical graph topology verified,,PASS
+Graph edge indices verified,,PASS
+Normalized adjacency verified,,PASS
+All 132 original feature mappings verified,,PASS
+Measurement availability masks verified,,PASS
+Physical incident line mappings verified,,PASS
+Saved normalization scalers verified,,PASS
+Raw dataset and targets loaded,,PASS
+Raw timestamp continuity verified,,PASS
+Training-only scaler statistics independently verified,,PASS
+TRAIN raw label alignment,,PASS
+TRAIN timestamp alignment,,PASS
+TRAIN tensor dimensions and data types,,PASS
+TRAIN full numerical validation,,PASS
+TRAIN measurement reconstruction,,PASS
+VAL raw label alignment,,PASS
+VAL timestamp alignment,,PASS
+VAL tensor dimensions and data types,,PASS
+VAL full numerical validation,,PASS
+VAL measurement reconstruction,,PASS
+TEST raw label alignment,,PASS
+TEST timestamp alignment,,PASS
+TEST tensor dimensions and data types,,PASS
+TEST full numerical validation,,PASS
+TEST measurement reconstruction,,PASS
+Chronological split separation verified,,PASS
+No overlapping windows across splits,,PASS
+No duplicated observation indices across splits,,PASS

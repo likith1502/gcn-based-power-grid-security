@@ -1,0 +1,4 @@
+Split,Observations,Normal,Attack,Maximum Reconstruction Error,Label Alignment,Timestamp Alignment,Tensor Validation,Status
+train,349997,140284,209713,0.000244140625,PASS,PASS,PASS,PASS
+val,74997,29986,45011,0.000244140625,PASS,PASS,PASS,PASS
+test,74997,30043,44954,0.000244140625,PASS,PASS,PASS,PASS
