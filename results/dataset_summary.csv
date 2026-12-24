@@ -1,0 +1,15 @@
+Parameter,Value
+Dataset,IEEE 14-Bus FDIA Dataset
+Total observations,500000
+Input features,132
+Total classes,31
+Normal observations,200315
+Attack observations,299685
+Missing values,0
+Infinite values,0
+Power flow features,80
+Power injection features,52
+Temporal steps,4
+Total buses,14
+Transmission lines,20
+Adjacency matrix shape,"(14, 14)"
