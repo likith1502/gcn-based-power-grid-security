@@ -1,0 +1,18 @@
+Parameter,Value
+Original observations,500000
+Usable observations,499991
+Excluded observations,9
+Measurement features,132
+Temporal window size,4
+Features per time step,33
+Training observations,349997
+Validation observations,74997
+Testing observations,74997
+Binary classes,2
+Multiclass classes,31
+Duplicate observations,0
+Missing values,0
+Normalization method,StandardScaler
+Splitting strategy,Chronological 70:15:15
+Class imbalance strategy,Balanced class weights
+Verified preprocessing artifacts,19

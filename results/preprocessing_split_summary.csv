@@ -1,0 +1,5 @@
+Dataset,Observations,Percentage
+Training,349997,69.9994
+Validation,74997,14.9994
+Testing,74997,14.9994
+Excluded,9,0.0018
